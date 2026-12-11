@@ -48,6 +48,9 @@
     <requiredProperty key="SERVICE_CONNECTOR_ENABLED">
       <defaultValue>false</defaultValue>
     </requiredProperty>
+    <requiredProperty key="SERVICE_CONNECTOR2_ENABLED">
+      <defaultValue>false</defaultValue>
+    </requiredProperty>
     <requiredProperty key="gitignore">
       <defaultValue>.gitignore</defaultValue>
     </requiredProperty>

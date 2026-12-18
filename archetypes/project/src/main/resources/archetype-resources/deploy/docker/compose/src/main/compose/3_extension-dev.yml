@@ -9,6 +9,7 @@ services:
     environment:
       CACHE_HOST: ""
       CACHE_PORT: ""
+      REPOSITORY_SERVICE_OAUTH2_REPLAY_STORE: "memory"
     volumes:
       - "${symbol_dollar}{GIT_ROOT}/deploy/repository/Backend/alfresco/module/target/${rootArtifactId}-repository-backend-alfresco-module-${symbol_dollar}{org.edu_sharing:${rootArtifactId}-repository-backend-alfresco-module:amp.version}.amp:/opt/alfresco/amps/alfresco/3/${rootArtifactId}-repository-backend-alfresco-module-${symbol_dollar}{org.edu_sharing:${rootArtifactId}-repository-backend-alfresco-module:amp.version}.amp"
       - "${symbol_dollar}{GIT_ROOT}/deploy/repository/Backend/services/core/target/${rootArtifactId}-repository-backend-services-core-${symbol_dollar}{org.edu_sharing:${rootArtifactId}-repository-backend-services-core:jar.version}.jar:/opt/alfresco/tomcat/webapps/edu-sharing/WEB-INF/lib/${rootArtifactId}-repository-backend-services-core-${symbol_dollar}{org.edu_sharing:${rootArtifactId}-repository-backend-services-core:jar.version}.jar"
